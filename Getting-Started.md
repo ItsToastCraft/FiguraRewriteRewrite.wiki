@@ -1,0 +1,12 @@
+## Setting Up Figura 
+Install Figura from Modrinth, Curseforge, or compile it from GitHub (if you know what you're doing). Once finished installing put it in your mods folder. Figura is a Fabric mod, so make sure that the Fabric modloader is installed. Figura also requires the Fabric API, which also goes into the mods folder. If you don't know where the mods folder is, type `%appdata%\Roaming\.minecraft` into the search bar if you're on Windows. This will take you to your Minecraft folder.
+
+
+## Creating Your First Model in Blockbench
+Install [Blockbench](https://www.blockbench.net) and follow the installation instructions. Once Blockbench has finished installing, create a Minecraft Skin template as a base. Import your skin if you'd like. Convert this model to the Generic Model format by going to `File > Convert Project > Generic Model`. Now add cubes to the model! Some easy things to add are ears, tails, additions to the secondary layer, bows, ties, and additional clothes. When adding something to the head, make sure to put it in the `Head` folder in Blockbench to ensure that it rotates with the head. For tails, place in the `Body` folder. Any additions to the arms should be placed in the `LeftArm/RightArm` groups respectively, etc. You are also able to add animations but those are too complex for the beginning stages of using Blockbench on this page. Animations will be explained further along in this wiki.
+For a written tutorial of how to make some simple wings in Blockbench, click [here]
+
+## Exporting a Blockbench model for Use In-game
+Once finished, find `.minecraft\figura\avatars\` and create a new folder there. Save the Blockbench model into this folder, it can be named anything. In 0.1.0+, textures are read in the model itself, so there is no need to save the textures. Go back into the folder created in avatars with a file explorer and create a .txt file named
+[avatar.json](https://user-images.githubusercontent.com/56282814/185232548-8e749c4b-ade3-4a07-9c0f-f0be73ad4a67.png).
+ This file is required to tell Figura that the folder contains an avatar (Figura: wow :O an avatar). Make sure to have [file extensions](https://cdn.discordapp.com/attachments/808155531389698079/866441704693563413/100190d1473193093-hide-show-file-name-extensions-windows-10-a-file_name_extensions-file_explorer.png) turned on to ensure that it is not called avatar.json.txt. The avatar is ready to load in-game now!
