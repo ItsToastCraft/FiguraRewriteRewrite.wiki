@@ -10,3 +10,5 @@ For a written tutorial of how to make some simple wings in Blockbench, click [he
 Once finished, find `.minecraft\figura\avatars\` and create a new folder there. Save the Blockbench model into this folder, it can be named anything. In 0.1.0+, textures are read in the model itself, so there is no need to save the textures. Go back into the folder created in avatars with a file explorer and create a .txt file named
 [avatar.json](https://user-images.githubusercontent.com/56282814/185232548-8e749c4b-ade3-4a07-9c0f-f0be73ad4a67.png).
  This file is required to tell Figura that the folder contains an avatar (Figura: wow :O an avatar). Make sure to have [file extensions](https://cdn.discordapp.com/attachments/808155531389698079/866441704693563413/100190d1473193093-hide-show-file-name-extensions-windows-10-a-file_name_extensions-file_explorer.png) turned on to ensure that it is not called avatar.json.txt. The avatar is ready to load in-game now!
+
+Once you have successfully imported it in game, select it in the Figura menu which can be found by pressing ``Esc``. Upload your model to make other Figura users see it. 
